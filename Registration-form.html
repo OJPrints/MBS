@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css" integrity="sha512-SzlrxWUlpfuzQ+pcUCosxcglQRNAq/DZjVsC0lE40xsADsfeQoEypE+enwcOiGjk/bSuGGKHEyjSoQ1zVisanQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://kit.fontawesome.com/763a7d9dec.js" crossorigin="anonymous"></script>
+    <!--font-family-->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Cinzel|Fauna+One">
+    <link href="https://fonts.googleapis.com/css?family=Poppins:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i" rel="stylesheet">
+
+
+    <title>Jetzt anmelden</title>
+</head>
+  
+<body>
+
+  <style>
+    html, body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden; /* Prevent horizontal scrolling */
+    width: 100%;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+/* Ensure all elements respect the viewport width */
+* {
+    box-sizing: border-box;
+    max-width: 100%;
+    scroll-behavior: smooth;
+}
+    body {
+        font-family: 'Arial', sans-serif;
+        background-color: #f0f8ff;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        overflow-x: hidden;
+        scroll-behavior: smooth;
+    }
+
+    .heading {
+      margin-top: 100px;
+        width: 100%;
+        padding: 20px;
+        max-width: 500px;
+    }
+
+    h1 {
+       
+        color: #2c3e50;
+        margin-bottom: 20px;
+        font-size: 2em;
+        animation: fadeIn 1s ease-in-out;
+        font-family: Cinzel, serif;
+        font-weight: 1000;
+        word-wrap: break-word;
+        text-align: center;
+        align-self: center;
+    }
+
+    .form-container {
+        background-color: #fff;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        padding: 20px;
+        border-radius: 8px;
+        width: 100%;
+        max-width: 500px; /* Center the form and limit the width */
+        animation: slideUp 0.8s ease-in-out;
+        font-family: 'Fauna One', serif;
+    }
+
+    .form-container input,
+    .form-container select,
+    .form-container textarea {
+        width: 100%;
+        padding: 10px;
+        margin: 10px 0;
+        border: 1px solid #ddd;
+        border-radius: 5px;
+        font-size: 1em;
+        box-sizing: border-box;
+        transition: all 0.3s ease;
+    }
+
+    .form-container input:focus,
+    .form-container select:focus,
+    .form-container textarea:focus {
+        border-color: #1f254b;
+        outline: none;
+        box-shadow: 0 0 8px rgba(52, 152, 219, 0.3);
+    }
+
+    .form-container button {
+        background-color: #3498db;
+        color: white;
+        border: none;
+        padding: 12px;
+        width: 100%;
+        border-radius: 5px;
+        font-size: 1.2em;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+    }
+
+    .form-container button:hover {
+        background-color: #aab929;
+    }
+
+    .form-container label {
+        font-size: 1.1em;
+        margin-bottom: 5px;
+        color: #34495e;
+    }
+
+    .form-container .form-row {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .form-container .form-row input {
+        width: 100%;
+    }
+
+    .error {
+        color: red;
+        font-size: 0.9em;
+        margin-top: 5px;
+    }
+
+    @keyframes fadeIn {
+        0% {
+            opacity: 0;
+        }
+        100% {
+            opacity: 1;
+        }
+    }
+
+    @keyframes slideUp {
+        0% {
+            transform: translateY(30px);
+            opacity: 0;
+        }
+        100% {
+            transform: translateY(0);
+            opacity: 1;
+        }
+    }
+
+    /* Media Queries for Responsiveness */
+    @media (max-width: 768px) {
+        h1 {
+            font-size: 1.8em;
+            margin-top: 35%;
+            padding-top: 2rem;
+        }
+
+       
+
+        .form-container {
+            padding: 15px;
+            box-shadow: none;
+        }
+
+        .form-container .form-row {
+            flex-direction: column;
+        }
+
+        .form-container input,
+        .form-container select,
+        .form-container textarea {
+            font-size: 1em;
+        }
+
+        .form-container button {
+            font-size: 1em;
+        }
+    }
+
+    @media (max-width: 480px) {
+        h1 {
+            font-size: 1.5em;
+            margin-top: 10%;
+        }
+
+        .form-container {
+            padding: 10px;
+        }
+
+        .form-container input,
+        .form-container select,
+        .form-container textarea {
+            font-size: 0.9em;
+        }
+
+        .form-container button {
+            font-size: 1em;
+            padding: 10px;
+        }
+    }
+
+    @media (max-width: 320px) {
+        h1 {
+            font-size: 1.2em;
+        }
+
+        .form-container button {
+            padding: 8px;
+            font-size: 0.9em;
+        }
+    }
+</style>
+
+<center>
+    <div class="heading">
+  <h1>School <span style="color: #aab929;"> Registration Form</span></h1>
+</div>
+  <div class="form-container">
+    <form action="form.php" method="post" id="registrationForm" onsubmit="return validateForm()">
+      <div>
+        <label for="FullName">Full Name</label>
+        <input type="text" id="FullName" placeholder="As it is on the Birth Certificate" name="FullName" required>
+        <div id="FullnameError" class="error"></div>
+      </div>
+      
+
+      <div class="form-row">
+        <div>
+          <label for="dob">Date of Birth</label>
+          <input type="date" id="Dob" name="Dob" required>
+          <div id="dobError" class="error"></div>
+        </div>
+
+        <div>
+          <label for="gender">Gender</label>
+          <select id="Gender" name="Gender" required>
+            <option value="" disabled selected>Select Gender</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+            <option value="Other">Other</option>
+          </select>
+          <div id="genderError" class="error"></div>
+        </div>
+      </div>
+
+      <div>
+        <label for="address">Home Address</label>
+        <textarea id="Address" name="Address" rows="4" required placeholder="Include (Country, State, home address, mailbox if you have one)"></textarea>
+        <div id="addressError" class="error"></div>
+      </div>
+
+      <div>
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="Phone" name="Phone" required placeholder="e.g. (+country code) xxx-xxx-xxx">
+        <div id="phoneError" class="error"></div>
+      </div>
+
+      <div>
+        <label for="email">Email Address</label>
+        <input type="email" id="Email" name="Email" required>
+        <div id="emailError" class="error"></div>
+      </div>
+
+      <div>
+        <label for="grade">Speciality</label>
+        <select id="Grade" name="Grade" required>
+          <option value="" disabled selected>Select Speciality</option>
+          <option value="Klempner/i">Klempner/i</option>
+          <option value="Fachverkäuferin im Lebensmittelhandwerk">Fachverkäuferin im Lebensmittelhandwerk</option>
+          <option value="Beton und Stahl, Betonbauer">Beton und Stahl, Betonbauer</option>
+          <option value="Fleischer Fleischerin">Fleischer Fleischerin </option>
+          <option value="Rohrleitungsbauer/in">Rohrleitungsbauer/in</option>
+           <option value="⁠Struckateur">⁠Struckateur</option>
+            <option value="Gerüstbauer/in">Gerüstbauer/in</option>
+            <option value="Fachmannfachfrau für Systemgastronomie">Fachmannfachfrau für Systemgastronomie</option>
+            <option value="Bäckerin Bäckerin">Bäckerin Bäckerin</option>
+          <!-- Add more grades as necessary -->
+        </select>
+        <div id="gradeError" class="error"></div>
+      </div>
+
+      <div>
+        <label for="class">Level</label>
+        <select id="class" name="class" required>
+          <option value="Select class" disabled selected>Select Class</option>
+          <option value="A1">A1</option>
+          <option value="B1">B1</option>
+          <option value="A2">A2</option>
+          <option value="B2">B2 </option>
+  
+        </select>
+        <div id="classError" class="error"></div>
+      </div>
+
+
+      <button type="submit" type="Submit" value="Submit" name="Submit">Register</button>
+    </form>
+  </div>
+</center>
+
+  <script>
+    function validateForm() {
+      let isValid = true;
+
+      // Clear previous error messages
+      const errorElements = document.querySelectorAll('.error');
+      errorElements.forEach(element => element.textContent = '');
+
+      // Validation logic
+      const firstName = document.getElementById('FullName').value;
+      if (!FullName) {
+        document.getElementById('FullNameError').textContent = 'Full name is required.';
+        isValid = false;
+      }
+
+      const dob = document.getElementById('dob').value;
+      if (!dob) {
+        document.getElementById('dobError').textContent = 'Date of birth is required.';
+        isValid = false;
+      }
+
+      const gender = document.getElementById('gender').value;
+      if (!gender) {
+        document.getElementById('genderError').textContent = 'Gender is required.';
+        isValid = false;
+      }
+
+      const address = document.getElementById('address').value;
+      if (!address) {
+        document.getElementById('addressError').textContent = 'Address is required.';
+        isValid = false;
+      }
+
+      
+  
+
+      const email = document.getElementById('email').value;
+      const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!email.match(emailPattern)) {
+        document.getElementById('emailError').textContent = 'Please enter a valid email address.';
+        isValid = false;
+      }
+
+      const grade = document.getElementById('grade').value;
+      if (!grade) {
+        document.getElementById('gradeError').textContent = 'Grade level is required.';
+        isValid = false;
+      }
+
+      return isValid;
+    }
+  </script>
+
+  
+
+</body>
+</html>
+
+    
+

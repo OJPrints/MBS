@@ -1,0 +1,9 @@
+# Local / server-only files
+backups/
+config/
+error_log
+*.sql
+
+# OS
+Thumbs.db
+.DS_Store

@@ -1,0 +1,12 @@
+# Exclude from Netlify deploy (security + smaller uploads)
+backups/
+config/
+School Website/
+*.sql
+error_log
+admin.php
+admin2.php
+Update.php
+Update1.php
+msg.php
+msgbox.php
